@@ -21,15 +21,32 @@
 ## Clone the repo locally
 ![image](https://user-images.githubusercontent.com/187608/197317650-349e5c97-d4c4-44a8-a2c2-ad3290a19f8f.png)
 
-1. `git clone git@github.com:monello/udemy-unittesting-ts-node-jest.git`
-1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
+1. Open a Git Bash terminal in the folder where you want to clone the project
+
+![image](https://user-images.githubusercontent.com/187608/197317878-c64cf74e-0158-481f-a50e-d8e6bc5db586.png)
+
+2. Don't create any folders just run: 
+
+```
+git clone git@github.com:monello/udemy-unittesting-ts-node-jest.git
+```
+
+3. Set your GitHub username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
+
 ```
 git config user.name "monello"
 git config user.email "louw.morne@gmail.com"
 ```
 
-1. Double-check the username and email
+4. Double-check the username and email
+
 ```
 git config --get user.name
 git config --get user.email
+```
+
+5. Open the project in VS Code
+
+```
+code .
 ```
