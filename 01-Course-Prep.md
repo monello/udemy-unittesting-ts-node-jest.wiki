@@ -19,7 +19,9 @@
     1. Useful Resources
 
 ## Clone the repo locally
-1. `git clone git@github.com:monello/new-project-name.git`
+![image](https://user-images.githubusercontent.com/187608/197317650-349e5c97-d4c4-44a8-a2c2-ad3290a19f8f.png)
+
+1. `git clone git@github.com:monello/udemy-unittesting-ts-node-jest.git`
 1. Set your github username and password in the gitconfig for this project (mine is different than my work details, that is why I set it per each personal project)
 ```
 git config user.name "monello"
